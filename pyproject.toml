@@ -3,7 +3,7 @@ requires = ["setuptools>=68"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "manychat-claude-reply-bridge"
+name = "manychat-ai-reply-bridge"
 version = "0.1.0"
 description = "A secure HTTPS endpoint that lets a ManyChat flow (External Request or Dynamic Block) get an answer from Claude: knowledge-base answers with sources, lead qualification into custom fields and tags, human handover, opt-out, all inside ManyChat's 10-second limit."
 requires-python = ">=3.10"

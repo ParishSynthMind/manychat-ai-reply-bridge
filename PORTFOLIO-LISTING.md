@@ -2,7 +2,7 @@
 
 **Status: ready to post (Parish pre-approved posting on 17 Nov once the live test passed).**
 
-Repo: https://github.com/ParishSynthMind/manychat-claude-reply-bridge
+Repo: https://github.com/ParishSynthMind/manychat-ai-reply-bridge
 Thumbnail (4:3): `media/thumbnail-4x3.png`. Extra images: `media/live-run-dm.png`, `media/live-run-actions.png`, `media/flow-diagram.png`.
 
 ## Upwork
